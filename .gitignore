@@ -1,0 +1,6 @@
+__pycache__/
+.DS_Store
+*.pdf
+*.zip
+improved/inputs/cps/
+improved/inputs/package/

@@ -1,0 +1,19 @@
+file	address	date	bytes	sha256
+package/All.xls	https://reproducibility.worldbank.org/catalog/255/download/750/RR_WLD_2025_276.zip (inside the zip)	2026-12-22	48128	3795e5e81e1b1bee87354e4d455bec4575364e3a83f3271e8d3a32b40819307f
+package/ISCO_SOC_Crosswalk.xls	https://reproducibility.worldbank.org/catalog/255/download/750/RR_WLD_2025_276.zip (inside the zip)	2026-12-22	319488	59663f0eecb8a94e9bd569fe0a13227ad1976ecb1fba2a3e01377b03b5134719
+package/SOCAIOE.dta	https://reproducibility.worldbank.org/catalog/255/download/750/RR_WLD_2025_276.zip (inside the zip)	2026-12-22	380635	79fee22d836ff8f0ad542049aa38f9923340103bc91f1b2bdcca4258538e7ced
+cps/08ASEC2018_Data_Dict_Full.txt	https://www2.census.gov/programs-surveys/cps/datasets/2018/march/08ASEC2018_Data_Dict_Full.txt	2026-12-23	170961	eb6ad973a5a1da618d2e7d3938bcafc83ab95e44d0d791318360c1d612258838
+cps/January_2017_Record_Layout.txt	https://www2.census.gov/programs-surveys/cps/datasets/2017/basic/January_2017_Record_Layout.txt	2026-12-23	104678	b5d977f86f2745d8d692612c8a3debf024f4be29a12b8cfc07664d8a6116e7a3
+cps/apr18pub.zip	https://www2.census.gov/programs-surveys/cps/datasets/2018/basic/apr18pub.zip	2026-12-23	12566751	bd4e415606f1e277c2e0e9b05f82922df42f13dfcb08c0b34b132026dd72a9ab
+cps/asec2018_pubuse.zip	https://www2.census.gov/programs-surveys/cps/datasets/2018/march/asec2018_pubuse.zip	2026-12-23	28841465	ba39ce663da1c184a739904c56111e5a36d6f3bb713fa0b1f06082e66a648441
+cps/aug18pub.zip	https://www2.census.gov/programs-surveys/cps/datasets/2018/basic/aug18pub.zip	2026-12-23	12421028	e4defe09e6de0a80c65461311e0e69abf546e2a5546688b4c8fc63f9ca388098
+cps/dec18pub.zip	https://www2.census.gov/programs-surveys/cps/datasets/2018/basic/dec18pub.zip	2026-12-23	12265027	dbc3669aaa70775828351467a68f920d94fb16d887af7c77344320fd2f90f810
+cps/feb18pub.zip	https://www2.census.gov/programs-surveys/cps/datasets/2018/basic/feb18pub.zip	2026-12-23	12640684	3cfbceb699125026ee0976f19e0d31cfba0c321bd8b822ce9e1fd6557fc76b2e
+cps/jan18pub.zip	https://www2.census.gov/programs-surveys/cps/datasets/2018/basic/jan18pub.zip	2026-12-23	12727864	145a37496add04dbb97287a04a0ee7dc37d5ff39f9f10ec0bc10b3be0b76c48c
+cps/jul18pub.zip	https://www2.census.gov/programs-surveys/cps/datasets/2018/basic/jul18pub.zip	2026-12-23	12442775	fd8a1c384e5345e4146d7b335cd1fb3f4ebd9ce87d85a050fe4ebdaedf131d1e
+cps/jun18pub.zip	https://www2.census.gov/programs-surveys/cps/datasets/2018/basic/jun18pub.zip	2026-12-23	12492711	3b5a98f909fd2c0fd8bff2b6a5154218ad6c084a619f13c559342e8d608973dc
+cps/mar18pub.zip	https://www2.census.gov/programs-surveys/cps/datasets/2018/basic/mar18pub.zip	2026-12-23	12525542	44f0af9fbe4f5cea1636f350d45df2945e6663cb75a1fd76562387e15a2cfa3b
+cps/may18pub.zip	https://www2.census.gov/programs-surveys/cps/datasets/2018/basic/may18pub.zip	2026-12-23	12487801	c624c056f69ded03b66dbaf981954481e993a5a01795718b3378ede135373258
+cps/nov18pub.zip	https://www2.census.gov/programs-surveys/cps/datasets/2018/basic/nov18pub.zip	2026-12-23	12363587	a98f7c67b3dde5df2c79785694ba94408977bcfcbca5e04dca2fd82850c5e627
+cps/oct18pub.zip	https://www2.census.gov/programs-surveys/cps/datasets/2018/basic/oct18pub.zip	2026-12-23	12448028	673e2a122f57900fe1ef710e57205e402d3636243548aeabe5e092e29d2e8b43
+cps/sep18pub.zip	https://www2.census.gov/programs-surveys/cps/datasets/2018/basic/sep18pub.zip	2026-12-23	12477420	69d70a230551c24a11435e09dad50d98e0c001b09c7ec3b9c0c8d51027a6783e

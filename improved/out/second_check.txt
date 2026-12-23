@@ -1,0 +1,30 @@
+SCORES. International codes 424; ends -2.1228 and 1.4462. Rows of the crosswalk with a score: 1092; kept by the rule: 424.
+US Census codes with a score: 285 under the rule, 534 with every row kept.
+
+WHO IS LEFT OUT. Employed people in the file 58809; in the average 40426; left out 18383 (31.3%), of whom 17210 (29.3%) by the one-row rule and 1173 (2.0%) because their Census code has no score in any row.
+
+THE AVERAGE UNDER EACH CHOICE, July 2018 (authors 62.750122)
+  household weight                        62.7502   used
+  final weight                            62.4759
+  composited weight                       62.5337
+  family weight                           62.5288
+  longitudinal weight                     62.6089
+  rotation weight                         63.3378
+  veterans weight                         62.5634
+  no weight                               62.8143
+  everyone with a job code (42377 people)  62.4043
+  every scored code, the group score      62.3257   (composited person weight 62.1386)
+  every scored code, its own US score     61.3950   (composited person weight 61.1935)
+  ends of the scale as printed in the paper (-2.67 and 1.58)  65.5715
+GROUPS (they do not enter the average above)
+  rural (authors 56.6858): no metropolitan size class 56.6861 used; GTMETSTA = 2 56.3830; central city status 3 56.3830
+  primary (authors 28.4838), last grade 4, 6 or 8: 30.4710, 28.4839 used, 30.4431
+  secondary (authors 46.8273), first grade 5, 7 or 9: 46.1807, 46.8273 used, 47.3056
+
+WHY NOT TO THE LAST DIGIT. The weight has four decimals in the public file. Largest gap to the authors over the twelve averages:
+  as published                 0.0003159   average 62.750153
+  rounded to a whole number    0.0002945   average 62.750152
+  decimals cut off             0.0000025   average 62.750122
+
+Scores of code/01_scores.R that differ from these: 0 of 285
+PASSED

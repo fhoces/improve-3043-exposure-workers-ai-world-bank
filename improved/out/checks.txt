@@ -1,0 +1,24 @@
+Checks of 23 December 2026. Authors = their result workbook Tables/All.xls, sheet by sheet, unless said. All pairs: out/checks.csv.
+
+MAIN OUTPUT, average exposure of US workers aged 15 to 64
+  authors 62.750122 (63 in Table 3), ours 62.750153. Within 4 percent: PASSED. Rounds to 63: PASSED.
+Sample size                 40,426 against 40,426                 PASSED
+Women, men                  67.3466, 58.1983 against 67.3467, 58.1983    PASSED
+Urban, rural                63.8971, 56.6858 against 63.8973, 56.6861    PASSED
+Ages 15-24, 25-34, 35-64    50.5238, 62.7464, 65.5095 against 50.5235, 62.7464, 65.5096    PASSED
+Education, four groups      38.8759, 28.4838, 46.8273, 71.6856 against 38.8760, 28.4839, 46.8273, 71.6856    PASSED
+Index values typed in the authors' figure code
+  Roofers 10.36209, mechanics 33.1738, customs inspectors 57.96186, payroll clerks 94.7156: equal to the printed digits    PASSED
+Lowest and highest occupation: Dancers and Choreographers, Financial Managers, as in the paper    PASSED
+CPS: 180,084 persons in the March supplement, population 323.2 million; 157.0 million employed in July 2018
+  (not compared with a published Census Bureau or BLS total: none was fetched)    READ ONLY
+Second computation in Python (test/independent_mean.py): 40,426 people, 62.750153    PASSED
+
+Second check, a separate agent (out/second_check.txt): scores and averages computed again without code/: 0 of 285 scores differ    PASSED
+  With the decimals of the weight cut off, all twelve averages within 0.000003 of the authors' (main 62.750122 in both).
+
+Order of the work: the file was identified by the sample size, not by the average. The plan's limit was 1 percent; five months
+pass it, and July was taken because its count is exactly the authors'. The weight, the rural group and
+the education groups were identified afterwards, by comparing versions with the authors' figures.
+Without that step: the plan's default (March supplement, its own weight) gives 63.18, and July with the usual person weights
+gives 62.48 (final) or 62.53 (composited). All three are within 4 percent and round to 63 or 62.
