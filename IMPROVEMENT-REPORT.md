@@ -5,8 +5,8 @@
 | Study | The Exposure of Workers to Artificial Intelligence in Low- and Middle-Income Countries |
 | Authors | Gabriel Demombynes, Jörg Langbein and Michael Weber, 2025 |
 | Version used | World Bank Policy Research Working Paper 11057, update of March 2025, https://doi.org/10.1596/1813-9450-11057 |
-| Census score before | 4 of 7: the survey microdata are restricted to World Bank staff, and the code needs Stata |
-| Census score after | 7 of 7: the main output comes out from public raw data. Marks "our translation", "public survey files in place of the World Bank's copy", "month and weight found with the authors' figures", "United States only" |
+| Census score before | 3 of 6: the survey microdata are restricted to World Bank staff, and the code needs Stata |
+| Census score after | 6 of 6: the main output comes out from public raw data. Marks "our translation", "public survey files in place of the World Bank's copy", "month and weight found with the authors' figures", "United States only" |
 | Date | 23 December 2026 |
 | Done by | Claude Opus 5.6 (plan, translation, checks, report; second check by a separate agent on the same model), under the census project's improvement protocol |
 | Cost | 3.56 dollars at API list prices: 2.12 for the searches, the code and its checks and 1.44 for the second check and this repository |
