@@ -4,6 +4,8 @@ World Bank Policy Research Working Paper 11057, 2025 (update of March 2025).
 
 **What was improved, and how it was checked: see the report, [IMPROVEMENT-REPORT.md](IMPROVEMENT-REPORT.md).**
 
+**Level since 31 December 2026.** The study as published: 3 of 6. With this improvement: 5 of 6. The level with this improvement went from 6 to 5: the exposure scores come finished from another study and enter only as an input, which counts as processed data, and level 6 needs raw data. See the note of that date at the end of the report.
+
 This repository holds one improvement made by the census of quantitative analyses of AI and the US economy. It is the United States part of
 the authors' Stata code translated to R and run on the public Current Population Survey (CPS), in place of a World Bank copy that outsiders
 cannot get. Everything is in `improved/`. It holds none of the authors' materials and no input data.

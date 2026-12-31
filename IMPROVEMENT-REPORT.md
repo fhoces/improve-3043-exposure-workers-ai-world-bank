@@ -6,7 +6,7 @@
 | Authors | Gabriel Demombynes, Jörg Langbein and Michael Weber, 2025 |
 | Version used | World Bank Policy Research Working Paper 11057, update of March 2025, https://doi.org/10.1596/1813-9450-11057 |
 | Census score before | 3 of 6: the survey microdata are restricted to World Bank staff, and the code needs Stata |
-| Census score after | 6 of 6: the main output comes out from public raw data. Marks "our translation", "public survey files in place of the World Bank's copy", "month and weight found with the authors' figures", "United States only" |
+| Census score after | 5 of 6 since 31 December 2026: the exposure scores come finished from another study and enter as an input, which counts as processed data; level 6 needs raw data. Before that date: 6 of 6: the main output comes out from public raw data. Marks "our translation", "public survey files in place of the World Bank's copy", "month and weight found with the authors' figures", "United States only" |
 | Date | 23 December 2026 |
 | Done by | Claude Opus 5.6 (plan, translation, checks, report; second check by a separate agent on the same model), under the census project's improvement protocol |
 | Cost | 3.56 dollars at API list prices: 2.12 for the searches, the code and its checks and 1.44 for the second check and this repository |
@@ -119,3 +119,9 @@ All in `improved/`. The authors' package is at the address in section 2.
 - `test/`: the second check, the short second computation, and the two scripts that found the weight and the groups.
 - `out/`: occupation scores, results, checks and choices.
 - `inputs/SOURCES.tsv`: the address and sha256 of each input. The inputs are not in the repository.
+
+## Note of 31 December 2026: the level of the study
+
+Some levels of the census changed on this date, after a second assessment of its studies. Nothing in the code or the results of this repository changed. The level with this improvement went from 6 to 5: the exposure scores come finished from another study and enter only as an input, which counts as processed data, and level 6 needs raw data. The code still runs on the raw public survey file. The exposure score of each occupation comes finished from an earlier study (Felten, Raj and Seamans, 2021).
+
+31 December 2026: as published 3 of 6, unchanged; with this improvement 6 to 5 of 6.
